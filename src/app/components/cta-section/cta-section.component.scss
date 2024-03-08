@@ -1,0 +1,15 @@
+.heading {
+  @apply text-2xl xl:text-4xl font-semibold leading-6 xl:leading-10;
+}
+
+.side-image {
+  max-height: 586px;
+}
+
+img {
+  max-width: unset;
+}
+
+.middle-image {
+  max-width: 100%;
+}
