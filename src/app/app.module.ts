@@ -8,6 +8,7 @@ import { HeaderComponent } from './components/header/header.component';
 import { CtaSectionComponent } from './components/cta-section/cta-section.component';
 import { FooterComponent } from './components/footer/footer.component';
 import {NgOptimizedImage} from "@angular/common";
+import {ContactPageComponent} from "./pages/contact-page/contact-page.component";
 
 @NgModule({
   declarations: [
@@ -15,7 +16,8 @@ import {NgOptimizedImage} from "@angular/common";
     HomePageComponent,
     HeaderComponent,
     CtaSectionComponent,
-    FooterComponent
+    FooterComponent,
+    ContactPageComponent
   ],
     imports: [
         BrowserModule,
