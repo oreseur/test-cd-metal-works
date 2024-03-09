@@ -17,7 +17,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:browser",
           "options": {
-            "outputPath": "dist/idaho-auto-aesthetics",
+            "outputPath": "dist/cd-metal-works",
             "index": "src/index.html",
             "main": "src/main.ts",
             "polyfills": [
@@ -65,10 +65,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "idaho-auto-aesthetics:build:production"
+              "browserTarget": "cd-metal-works:build:production"
             },
             "development": {
-              "browserTarget": "idaho-auto-aesthetics:build:development"
+              "browserTarget": "cd-metal-works:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -76,7 +76,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "idaho-auto-aesthetics:build"
+            "browserTarget": "cd-metal-works:build"
           }
         },
         "test": {
