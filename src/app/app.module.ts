@@ -6,13 +6,15 @@ import { AppComponent } from './app.component';
 import { HomePageComponent } from './pages/home-page/home-page.component';
 import { HeaderComponent } from './components/header/header.component';
 import { CtaSectionComponent } from './components/cta-section/cta-section.component';
+import { FooterComponent } from './components/footer/footer.component';
 
 @NgModule({
   declarations: [
     AppComponent,
     HomePageComponent,
     HeaderComponent,
-    CtaSectionComponent
+    CtaSectionComponent,
+    FooterComponent
   ],
   imports: [
     BrowserModule,
