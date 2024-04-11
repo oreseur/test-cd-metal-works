@@ -1,29 +1,31 @@
 .gallery-container {
   height: calc(100vh - 154px);
-
-  .grid {
-    position: relative;
-    z-index: 11;
-  }
-
-  :hover {
-    background-image: url("/assets/welding-2.jpg");
-    cursor: pointer;
-    height: 100%;
-    width: 100%;
-    background-size: cover;
-    background-position: center;
-    position: fixed;
-    z-index: 0;
-  }
 }
 
 .image-effect {
-  transition: opacity .55s;
-  opacity: 1;
+  position: relative;
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
 }
 
-.image-effect:hover {
-  //transition: opacity .55s;
-  opacity: 0;
+.image-effect::after {
+  content: ''; /* This is necessary for a pseudo-element */
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6); /* Semi-transparent black overlay */
+  opacity: 0; /* Start fully transparent */
+  transition: opacity 0.3s ease; /* Smooth transition for the hover effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-effect:hover::after,
+.image-effect:hover .image-text {
+  opacity: 1; /* Fully visible when hovered */
 }
