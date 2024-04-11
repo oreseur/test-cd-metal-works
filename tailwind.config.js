@@ -7,9 +7,17 @@ module.exports = {
   darkMode: false, // or 'media' or 'class'
   theme: {
     extend: {},
+    colors: {
+      'raisin-black': '#241E2Cff',
+      'yinmn-blue': '#405174ff',
+      'cool-gray': '#969DADff',
+      'dark-purple': '#332330ff',
+      'dark-purple-2': '#2B1F2Cff',
+      'white': '#ffffff'
+    }
   },
   variants: {
     extend: {},
   },
-  plugins: [],
+  plugins: [require("daisyui")],
 }

@@ -1,3 +1,44 @@
 @import 'tailwindcss/base';
 @import 'tailwindcss/components';
 @import 'tailwindcss/utilities';
+
+$yinmn-blue: #405174ff;
+$dark-purple: #332330ff;
+$khaki: #BCB4A5ff;
+$timberwolf: #CCC8BFff;
+$lion: #AD894Aff;
+$dun: #D0C3A8ff;
+$space-cadet: #151F40ff;
+
+img {
+  object-fit: cover;
+
+  &.rounded {
+    border-bottom-left-radius: var(--size-border-radius);
+    border-top-right-radius: var(--size-border-radius);
+  }
+
+  &.x-tall {
+    aspect-ratio: 1 / 2;
+  }
+
+  &.tall {
+    aspect-ratio: 4 / 5;
+  }
+
+  &.square {
+    aspect-ratio: 1 / 1;
+  }
+
+  &.wide {
+    aspect-ratio: 5 / 4;
+  }
+
+  &.wider {
+    aspect-ratio: 3 / 2;
+  }
+
+  &.x-wide {
+    aspect-ratio: 2 / 1;
+  }
+}

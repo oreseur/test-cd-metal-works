@@ -1,5 +1,6 @@
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
+import { FontAwesomeModule } from '@fortawesome/angular-fontawesome';
 
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
@@ -9,6 +10,7 @@ import { CtaSectionComponent } from './components/cta-section/cta-section.compon
 import { FooterComponent } from './components/footer/footer.component';
 import {NgOptimizedImage} from "@angular/common";
 import {ContactPageComponent} from "./pages/contact-page/contact-page.component";
+import {BannerComponent} from "./components/banner/banner.component";
 
 @NgModule({
   declarations: [
@@ -17,12 +19,14 @@ import {ContactPageComponent} from "./pages/contact-page/contact-page.component"
     HeaderComponent,
     CtaSectionComponent,
     FooterComponent,
-    ContactPageComponent
+    ContactPageComponent,
+    BannerComponent
   ],
     imports: [
         BrowserModule,
         AppRoutingModule,
-        NgOptimizedImage
+        NgOptimizedImage,
+        FontAwesomeModule
     ],
   providers: [],
   bootstrap: [AppComponent]

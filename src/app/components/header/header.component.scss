@@ -1,0 +1,62 @@
+@import 'src/styles.scss';
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: none; // No shadow initially
+  transition: box-shadow 0.3s; // Smooth transition for the shadow
+
+  /* When the element is sticky (scrolled past), apply the shadow */
+  &:is(sticky) {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); // Adjust the shadow as needed
+  }
+}
+
+.sticky-header.sticky {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); // Same shadow here
+}
+
+.shadow-md {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.anchor-underline {
+  display: inline-block;
+  padding-bottom:2px;
+  background-image: linear-gradient(#000 0 0);
+  background-position: 0 100%; /*OR bottom left*/
+  background-size: 0% 2px;
+  background-repeat: no-repeat;
+  transition:
+  background-size 0.3s,
+  background-position 0s 0.3s; /*change after the size immediately*/
+  color: black !important;
+}
+
+.anchor-underline:hover {
+  background-position: 100% 100%; /*OR bottom right*/
+  background-size: 100% 2px;
+  color: black !important;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 3s ease-out forwards;
+}
+
+.contact-spacing {
+  margin-right: 5rem !important;
+}
+
+.dropdown-border {
+  border-top: 2px solid $yinmn-blue;
+}
+
+.dropdown-item {
+  color: black !important;
+}

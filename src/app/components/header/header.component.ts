@@ -19,5 +19,9 @@ export class HeaderComponent {
     // @ts-ignore
     document.getElementById('MobileNavigation').classList.toggle('hidden');
 
+    window.addEventListener('scroll', function() {
+      let header = document.querySelector('.sticky-header') as any;
+      header.classList.toggle('sticky', window.scrollY > 0);
+    });
   }
 }
