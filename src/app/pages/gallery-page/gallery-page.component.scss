@@ -1,0 +1,19 @@
+.gallery-container {
+  height: calc(100vh - 154px);
+}
+
+.image-effect {
+ z-index: 1
+}
+
+.image-effect:hover {
+  //transition: opacity .55s;
+  left: 0;
+  filter: brightness(30%);
+  cursor: pointer;
+  height: 100%;
+  width: 100%;
+  background-size: cover;
+  position: fixed;
+  z-index: 0;
+}
