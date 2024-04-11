@@ -12,7 +12,7 @@ export class GalleryPageComponent {
   constructor(private sanitizer: DomSanitizer, private cd: ChangeDetectorRef) {}
 
   onMouseOver(imageUrl: string): void {
-    this.backgroundImageUrl = this.sanitizer.bypassSecurityTrustStyle(`url(${imageUrl})`);
+    this.backgroundImageUrl = `url(${imageUrl})`;
     this.cd.detectChanges(); // Manually trigger change detection
   }
 
