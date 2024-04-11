@@ -6,7 +6,7 @@
     z-index: 11;
   }
 
-  #img1:hover {
+  :hover {
     background-image: url("/assets/welding-2.jpg");
     cursor: pointer;
     height: 100%;
@@ -14,20 +14,8 @@
     background-size: cover;
     background-position: center;
     position: fixed;
-    left: 0;
+    z-index: 0;
   }
-
-  #img2:hover {
-    background-image: url("/assets/welding-1.jpg");
-    cursor: pointer;
-    height: 100%;
-    width: 100%;
-    background-size: cover;
-    background-position: center;
-    position: fixed;
-    left: 0;
-  }
-
 }
 
 .image-effect {
