@@ -1,19 +1,41 @@
 .gallery-container {
   height: calc(100vh - 154px);
+
+  .grid {
+    position: relative;
+    z-index: 11;
+  }
+
+  #img1:hover {
+    background-image: url("/assets/welding-2.jpg");
+    cursor: pointer;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+    left: 0;
+  }
+
+  #img2:hover {
+    background-image: url("/assets/welding-1.jpg");
+    cursor: pointer;
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: fixed;
+    left: 0;
+  }
+
 }
 
 .image-effect {
- z-index: 1
+  transition: opacity .55s;
+  opacity: 1;
 }
 
 .image-effect:hover {
   //transition: opacity .55s;
-  left: 0;
-  filter: brightness(30%);
-  cursor: pointer;
-  height: 100%;
-  width: 100%;
-  background-size: cover;
-  position: fixed;
-  z-index: 0;
+  opacity: 0;
 }
