@@ -23,6 +23,8 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   animation: clip-hero-anim 1.25s cubic-bezier(0.29, 0.8, 0.8, 0.98);
   will-change: clip-path;
 
+  height: calc(100vh - 154px);
+
   &__bg,
   &__cnt {
     align-self: center;
@@ -59,7 +61,6 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 
     & picture {
       display: flex;
-      height: $hero-height;
       width: $hero-width;
       animation: scaling-hero-anim 4s 0.25s cubic-bezier(0, 0.71, 0.4, 0.97)
       forwards;
@@ -155,5 +156,80 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 
   .top-left-image {
     max-width: 100%;
+  }
+}
+
+.quote-section {
+  background-color: white;
+
+  .swiper-buttons {
+    display: flex;
+    margin-top: 2rem;
+    width: 100%;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    background-color: $lion;
+    align-items: center;
+    right: 0;
+    height: 40px !important;
+    width: 40px !important;
+  }
+
+  // swiper testimonial styles
+
+  @media (max-width: 478px) {
+    .swiper-padding {
+      padding: 0 14px;
+    }
+  }
+
+  .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+
+    /* Center slide text vertically */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    -webkit-align-items: center;
+    align-items: center;
+  }
+
+  .swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .swiper-button-next::after, .swiper-button-prev::after {
+    display: none;
+    content: '';
+  }
+}
+
+.services-section {
+  background-color: $yinmn-blue;
+
+  .services {
+    background-color: $yinmn-blue;
+
+    .left-bar {
+      border-left: 4px solid $lion;
+    }
   }
 }
