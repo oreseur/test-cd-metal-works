@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { faArrowRight } from '@fortawesome/free-solid-svg-icons'
+import {NavigationEnd, Router} from "@angular/router";
 
 @Component({
   selector: 'app-root',
@@ -8,4 +8,17 @@ import { faArrowRight } from '@fortawesome/free-solid-svg-icons'
 })
 export class AppComponent {
   title = 'cd-metal-works';
+  showBanner = true;
+
+  constructor(private router: Router) {
+    router.events.subscribe((val) => {
+      if (val instanceof NavigationEnd) {
+        if (val.url == '/') {
+          this.showBanner = true;
+        } else {
+          this.showBanner = false;
+        }
+      }
+    })
+  }
 }
