@@ -1,4 +1,7 @@
 import { Component } from '@angular/core';
+import { faFacebook, faInstagram, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import {faArrowRight} from "@fortawesome/free-solid-svg-icons";
+
 
 @Component({
   selector: 'app-header',
@@ -6,6 +9,10 @@ import { Component } from '@angular/core';
   styleUrls: ['./header.component.scss']
 })
 export class HeaderComponent {
+  faFacebook = faFacebook;
+  faInstagram = faInstagram;
+  faLinkedin = faLinkedin;
+
   toggleMenu(){
 
     const icon = document.getElementById('bgIcon');
@@ -24,4 +31,6 @@ export class HeaderComponent {
       header.classList.toggle('sticky', window.scrollY > 0);
     });
   }
+
+  protected readonly faArrowRight = faArrowRight;
 }

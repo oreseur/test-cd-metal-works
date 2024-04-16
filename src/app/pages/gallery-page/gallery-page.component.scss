@@ -47,3 +47,11 @@
 .image-effect:hover .overlay-text {
   opacity: 1; /* Fully visible when hovered */
 }
+
+.image-1 {
+  background-image: url("/assets/forklift.jpg");
+}
+
+.image-1:hover {
+  background-image: url("/assets/combined-images-for-gallery/bitcoin-fans-combined.jpg");
+}

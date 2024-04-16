@@ -60,3 +60,9 @@
 .dropdown-item {
   color: black !important;
 }
+
+::ng-deep .svg-inline--fa {
+  height: 22px !important;
+  color: black !important;
+  cursor: pointer;
+}
