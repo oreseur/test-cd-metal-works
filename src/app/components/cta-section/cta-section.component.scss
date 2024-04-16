@@ -21,7 +21,17 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   animation: clip-hero-anim 1.25s cubic-bezier(0.29, 0.8, 0.8, 0.98);
   will-change: clip-path;
 
-  height: calc(80vh - 154px);
+  @media (max-width: 640px) {
+    height: calc(50vh - 154px);
+  }
+
+  @media (min-width: 768px) {
+    height: calc(60vh - 154px);
+  }
+
+  @media (min-width: 1024px) {
+    height: calc(80vh - 154px);
+  }
 
   img {
     position: absolute;
@@ -87,7 +97,18 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 
 .professionals-section {
   background-color: white;
-  width: 80vw;
+
+  @media (min-width: 640px) {
+    width: 100vw;
+  }
+
+  @media (min-width: 768px) {
+    width: 90vw;
+  }
+
+  @media (min-width: 1024px) {
+    width: 80vw;
+  }
 
   .bottom-right-image {
     bottom: 2rem;
@@ -114,7 +135,17 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 }
 
 .services-section {
-  width: 80vw;
+  @media (min-width: 640px) {
+    width: 100vw;
+  }
+
+  @media (min-width: 768px) {
+    width: 90vw;
+  }
+
+  @media (min-width: 1024px) {
+    width: 80vw;
+  }
 
   .services {
     background-color: $yinmn-blue;
@@ -127,7 +158,18 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 
 .quote-section {
   background-color: white;
-  width: 80vw;
+
+  @media (min-width: 640px) {
+    width: 100vw;
+  }
+
+  @media (min-width: 768px) {
+    width: 90vw;
+  }
+
+  @media (min-width: 1024px) {
+    width: 80vw;
+  }
 
   .swiper-buttons {
     display: flex;

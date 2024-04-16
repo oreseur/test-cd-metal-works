@@ -51,6 +51,10 @@
 
 .contact-spacing {
   margin-right: 5rem !important;
+
+  @media (max-width: 640px) {
+    margin-right: 1rem !important;
+  }
 }
 
 .dropdown-border {
