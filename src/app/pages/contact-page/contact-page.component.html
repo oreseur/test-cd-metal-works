@@ -1,7 +1,7 @@
 <section class="bg-white py-5">
     <div class="px-4 mx-auto max-w-screen-md">
         <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-center text-black">Contact Us</h2>
-        <form id="contact" #contact="ngForm" name="contact" class="space-y-8" (ngSubmit)="onSubmit($event)">
+        <form id="contact" #contact="ngForm" ngNativeValidate name="contact" class="space-y-8" (ngSubmit)="onSubmit($event)">
             <div>
                 <label for="name" class="block mb-2 text-sm font-medium text-black">Your name</label>
                 <input
@@ -51,6 +51,7 @@
             </div>
             <button form="contact"
                     type="submit"
+                    [disabled]="!contact.form.valid"
                     class="submit-button py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-primary-700 sm:w-fit hover:bg-primary-800 focus:ring-4 focus:outline-none focus:ring-primary-300">Send message</button>
         </form>
     </div>
