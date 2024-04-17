@@ -25,11 +25,10 @@ export class ContactPageComponent {
 
     const $form = $('#contact');
     const data = new HttpParams().set('form-name', 'contact')
-        .append('firstName', $form.find('input[name="firstName"]').val())
-        .append('lastName', $form.find('input[name="lastName"]').val())
+        .append('name', $form.find('input[name="name"]').val())
         .append('email', $form.find('input[name="email"]').val())
-        .append('zipCode', $form.find('input[name="zipCode"]').val())
-        .append('comments', $form.find('textarea[name="comments"]').val());
+        .append('subject', $form.find('input[name="subject"]').val())
+        .append('message', $form.find('textarea[name="message"]').val());
 
     console.log('form submitting', data);
 
