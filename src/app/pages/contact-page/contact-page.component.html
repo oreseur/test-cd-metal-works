@@ -1,24 +1,57 @@
 <section class="bg-white py-5">
     <div class="px-4 mx-auto max-w-screen-md">
         <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-center text-black">Contact Us</h2>
-        <form name="contact" method="POST" class="space-y-8" netlify>
+        <form id="contact" #contact="ngForm" name="contact" class="space-y-8" (ngSubmit)="onSubmit($event)">
             <div>
                 <label for="name" class="block mb-2 text-sm font-medium text-black">Your name</label>
-                <input type="text" name="name" id="name" class="bg-white shadow-sm border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-2.5" placeholder="First Last" required>
+                <input
+                        type="text"
+                        name="name"
+                        id="name"
+                        [(ngModel)]="contactFormData.name"
+                        class="bg-white shadow-sm border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-2.5"
+                        placeholder="First Last"
+                        #name="ngModel"
+                        required>
             </div>
             <div>
                 <label for="email" class="block mb-2 text-sm font-medium text-black">Your email</label>
-                <input type="email" name="email" id="email" class="bg-white shadow-sm border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-2.5" placeholder="name@gmail.com" required>
+                <input
+                        type="email"
+                        name="email"
+                        id="email"
+                        [(ngModel)]="contactFormData.email"
+                        class="bg-white shadow-sm border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-primary-500 focus:border-primary-500 block w-full p-2.5"
+                        placeholder="name@gmail.com"
+                        #email="ngModel"
+                        required>
             </div>
             <div>
                 <label for="subject" class="block mb-2 text-sm font-medium text-black">Subject</label>
-                <input type="text" name="subject" id="subject" class="bg-white block p-3 w-full text-sm text-gray-900 rounded-lg border border-gray-300 shadow-sm focus:ring-primary-500 focus:border-primary-500" placeholder="Let us know how we can help you" required>
+                <input
+                        type="text"
+                        name="subject"
+                        id="subject"
+                        [(ngModel)]="contactFormData.subject"
+                        class="bg-white block p-3 w-full text-sm text-gray-900 rounded-lg border border-gray-300 shadow-sm focus:ring-primary-500 focus:border-primary-500"
+                        placeholder="Let us know how we can help you"
+                        #subject="ngModel"
+                        required>
             </div>
             <div class="sm:col-span-2">
                 <label for="message" class="block mb-2 text-sm font-medium text-black">Your message</label>
-                <textarea id="message" name="message" rows="6" class="bg-white block p-2.5 w-full text-sm text-gray-900 rounded-lg shadow-sm border border-gray-300 focus:ring-primary-500 focus:border-primary-500" placeholder="Leave a comment..."></textarea>
+                <textarea
+                        id="message"
+                        name="message"
+                        [(ngModel)]="contactFormData.message"
+                        rows="6"
+                        #message="ngModel"
+                        class="bg-white block p-2.5 w-full text-sm text-gray-900 rounded-lg shadow-sm border border-gray-300 focus:ring-primary-500 focus:border-primary-500"
+                        placeholder="Leave a comment..."></textarea>
             </div>
-            <button class="submit-button py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-primary-700 sm:w-fit hover:bg-primary-800 focus:ring-4 focus:outline-none focus:ring-primary-300">Send message</button>
+            <button form="contact"
+                    type="submit"
+                    class="submit-button py-3 px-5 text-sm font-medium text-center text-white rounded-lg bg-primary-700 sm:w-fit hover:bg-primary-800 focus:ring-4 focus:outline-none focus:ring-primary-300">Send message</button>
         </form>
     </div>
 </section>

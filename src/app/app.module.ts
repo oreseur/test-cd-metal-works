@@ -12,6 +12,9 @@ import {NgOptimizedImage} from "@angular/common";
 import {ContactPageComponent} from "./pages/contact-page/contact-page.component";
 import {BannerComponent} from "./components/banner/banner.component";
 import {GalleryPageComponent} from "./pages/gallery-page/gallery-page.component";
+import {FormsModule} from "@angular/forms";
+import {HttpClientModule} from "@angular/common/http";
+import {ToastrModule} from "ngx-toastr";
 
 @NgModule({
   declarations: [
@@ -28,7 +31,16 @@ import {GalleryPageComponent} from "./pages/gallery-page/gallery-page.component"
         BrowserModule,
         AppRoutingModule,
         NgOptimizedImage,
-        FontAwesomeModule
+        FontAwesomeModule,
+        FormsModule,
+        HttpClientModule,
+        ToastrModule.forRoot({
+            timeOut: 5000,
+            newestOnTop: false,
+            onActivateTick: true,
+            maxOpened: 2,
+            // toastClass: "toastrStyling"
+        }),
     ],
   providers: [],
   bootstrap: [AppComponent],
