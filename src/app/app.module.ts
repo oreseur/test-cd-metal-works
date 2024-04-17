@@ -15,6 +15,7 @@ import {GalleryPageComponent} from "./pages/gallery-page/gallery-page.component"
 import {FormsModule} from "@angular/forms";
 import {HttpClientModule} from "@angular/common/http";
 import {ToastrModule} from "ngx-toastr";
+import {BrowserAnimationsModule} from "@angular/platform-browser/animations";
 
 @NgModule({
   declarations: [
@@ -25,7 +26,7 @@ import {ToastrModule} from "ngx-toastr";
     FooterComponent,
     ContactPageComponent,
     BannerComponent,
-    GalleryPageComponent
+    GalleryPageComponent,
   ],
     imports: [
         BrowserModule,
@@ -41,6 +42,7 @@ import {ToastrModule} from "ngx-toastr";
             maxOpened: 2,
             // toastClass: "toastrStyling"
         }),
+        BrowserAnimationsModule
     ],
   providers: [],
   bootstrap: [AppComponent],
