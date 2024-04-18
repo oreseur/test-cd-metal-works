@@ -16,6 +16,8 @@ import {FormsModule} from "@angular/forms";
 import {HttpClientModule} from "@angular/common/http";
 import {ToastrModule} from "ngx-toastr";
 import {BrowserAnimationsModule} from "@angular/platform-browser/animations";
+import {ServicesPageComponent} from "./pages/services-page/services-page.component";
+import {AboutPageComponent} from "./pages/about-page/about-page.component";
 
 @NgModule({
   declarations: [
@@ -27,6 +29,8 @@ import {BrowserAnimationsModule} from "@angular/platform-browser/animations";
     ContactPageComponent,
     BannerComponent,
     GalleryPageComponent,
+    ServicesPageComponent,
+    AboutPageComponent
   ],
     imports: [
         BrowserModule,
