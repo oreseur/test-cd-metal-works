@@ -1,8 +1,24 @@
 <meta name="description" title="Custom metal fabrication, welding, and millwright work | Services" content="CD Metal Works services such as custom metal fabrication, welding, and equipment setting/millwright work">
 
 <div class="h-100 pt-8">
-    <div class="grid grid-cols-3 mx-auto gap-4 services-section">
-        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
+    <h2 class="w-full font-bold lg:text-4xl text-3xl lg:leading-10 leading-9 mb-12 lg:text-center text-neutral-900">
+        What kind of services do we offer?
+    </h2>
+
+    <div class="grid grid-cols-2 mx-auto gap-4 services-section">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showWeldingService()">
+            <a>
+                <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
+            </a>
+            <div class="p-5">
+                <a>
+                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">Noteworthy technology acquisitions 2021</h5>
+                </a>
+                <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
+            </div>
+        </div>
+        
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
             <a href="#">
                 <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
             </a>
@@ -14,7 +30,7 @@
             </div>
         </div>
         
-        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
             <a href="#">
                 <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
             </a>
@@ -26,19 +42,7 @@
             </div>
         </div>
         
-        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
-            <a href="#">
-                <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
-            </a>
-            <div class="p-5">
-                <a href="#">
-                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">Noteworthy technology acquisitions 2021</h5>
-                </a>
-                <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
-            </div>
-        </div>
-        
-        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
             <a href="#">
                 <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
             </a>
@@ -50,29 +54,45 @@
             </div>
         </div>
 
-        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
-            <a href="#">
-                <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
-            </a>
-            <div class="p-5">
-                <a href="#">
-                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">Noteworthy technology acquisitions 2021</h5>
-                </a>
-                <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
-            </div>
-        </div>
+<!--        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">-->
+<!--            <a href="#">-->
+<!--                <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />-->
+<!--            </a>-->
+<!--            <div class="p-5">-->
+<!--                <a href="#">-->
+<!--                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">Noteworthy technology acquisitions 2021</h5>-->
+<!--                </a>-->
+<!--                <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>-->
+<!--            </div>-->
+<!--        </div>-->
 
-        <div class="max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
-            <a href="#">
-                <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
-            </a>
-            <div class="p-5">
-                <a href="#">
-                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">Noteworthy technology acquisitions 2021</h5>
-                </a>
-                <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>
-            </div>
-        </div>
+<!--        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">-->
+<!--            <a href="#">-->
+<!--                <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />-->
+<!--            </a>-->
+<!--            <div class="p-5">-->
+<!--                <a href="#">-->
+<!--                    <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900">Noteworthy technology acquisitions 2021</h5>-->
+<!--                </a>-->
+<!--                <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Here are the biggest enterprise technology acquisitions of 2021 so far, in reverse chronological order.</p>-->
+<!--            </div>-->
+<!--        </div>-->
     </div>
 </div>
 
+<app-modal #serviceModal title="Service">
+    <div class="grid grid-cols-1">
+        <img class="w-full" src="assets/welding-2.jpg">
+        <div>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus tincidunt consequat sapien, eget feugiat quam dignissim vitae. Morbi sit amet eros lacus. Curabitur convallis nunc quis faucibus finibus. Nunc suscipit non nisl ac suscipit. Duis sollicitudin accumsan suscipit. Aliquam sit amet magna libero. Morbi ornare rhoncus lacus ut euismod. Sed sed felis dolor. Etiam sapien magna, dapibus quis justo et, posuere rutrum massa. Vivamus erat ex, scelerisque ac tincidunt sed, imperdiet at eros. Nullam ut sagittis ligula. Quisque justo metus, gravida id ante quis, gravida scelerisque tortor. Mauris mollis eros a nibh posuere accumsan. Morbi quis aliquam tortor. Nulla fermentum dictum odio, et varius eros auctor vitae.
+
+            Vivamus finibus gravida lorem, sit amet tincidunt turpis. Morbi enim metus, varius sed nunc nec, aliquet posuere nulla. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Praesent sodales et leo id pellentesque. Praesent placerat, enim vel dapibus auctor, mauris nunc accumsan urna, non consequat tellus libero eget massa. Nam placerat quam eu magna efficitur imperdiet. Proin efficitur orci eget eros vehicula, non luctus orci tristique. Aenean iaculis ullamcorper diam ac egestas. Vestibulum hendrerit suscipit commodo. Nunc fringilla odio purus, et porta dolor vehicula ultrices. Vestibulum et dui urna.
+
+            Donec mi enim, posuere euismod fermentum interdum, semper sed massa. Donec felis mi, sollicitudin id nulla vel, consectetur porttitor lectus. Praesent mattis semper mauris, ac ultricies nibh rhoncus eu. Cras sed mattis magna. In quis ipsum mi. Maecenas lectus velit, commodo nec nibh at, vulputate ornare tortor. Integer non blandit felis. Nulla tincidunt, est dignissim dignissim vestibulum, lectus dolor pulvinar sapien, id mollis felis ipsum vel tellus. Praesent non sem vulputate, sodales metus et, dignissim sapien.
+
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla in feugiat nibh. Duis eu purus quis leo sagittis laoreet vel nec nunc. Curabitur ut porta dolor. Suspendisse accumsan at orci vel tempor. Morbi aliquam arcu nunc, in auctor nisl porta ut. Nullam ut quam ultrices, pulvinar felis in, varius lacus. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+            Phasellus quis eros eu diam suscipit tempor. Phasellus porttitor lectus ac lectus feugiat, id aliquam magna ultrices. Suspendisse dignissim, ante luctus luctus maximus, velit leo cursus ligula, quis consequat urna ipsum vitae ante. Aliquam a aliquet nisl. Sed accumsan nibh id ligula euismod accumsan. Vivamus sit amet metus vulputate, lacinia nunc vitae, mattis purus. Etiam vitae eleifend ligula. Fusce ut ultrices massa. Duis blandit ut augue ac pellentesque. Etiam sed congue diam.
+        </div>
+    </div>
+</app-modal>

@@ -18,6 +18,8 @@ import {ToastrModule} from "ngx-toastr";
 import {BrowserAnimationsModule} from "@angular/platform-browser/animations";
 import {ServicesPageComponent} from "./pages/services-page/services-page.component";
 import {AboutPageComponent} from "./pages/about-page/about-page.component";
+import {ModalComponent} from "./components/modal/modal.component";
+import {DialogModule} from "primeng/dialog";
 
 @NgModule({
   declarations: [
@@ -30,7 +32,8 @@ import {AboutPageComponent} from "./pages/about-page/about-page.component";
     BannerComponent,
     GalleryPageComponent,
     ServicesPageComponent,
-    AboutPageComponent
+    AboutPageComponent,
+    ModalComponent
   ],
     imports: [
         BrowserModule,
@@ -46,7 +49,8 @@ import {AboutPageComponent} from "./pages/about-page/about-page.component";
             maxOpened: 2,
             // toastClass: "toastrStyling"
         }),
-        BrowserAnimationsModule
+        BrowserAnimationsModule,
+        DialogModule
     ],
   providers: [],
   bootstrap: [AppComponent],

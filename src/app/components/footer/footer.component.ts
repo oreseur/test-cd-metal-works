@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import {faArrowRight} from "@fortawesome/free-solid-svg-icons";
 
 @Component({
   selector: 'app-footer',
@@ -20,4 +21,6 @@ export class FooterComponent {
     document.getElementById('MobileNavigation').classList.toggle('hidden');
 
   }
+
+    protected readonly faArrowRight = faArrowRight;
 }

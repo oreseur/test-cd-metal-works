@@ -1,0 +1,13 @@
+<p-dialog
+  [header]="title"
+  [(visible)]="_show"
+  [style]="{ width, height }"
+  [modal]="true"
+  [draggable]="true"
+  [resizable]="true"
+  appendTo="body">
+  <ng-content></ng-content>
+<!--  <ng-container *ngIf="!!templateRef">-->
+<!--    <ng-container *ngTemplateOutlet="templateRef"></ng-container>-->
+<!--  </ng-container>-->
+</p-dialog>

@@ -1,0 +1,11 @@
+@import 'src/styles.scss';
+
+::ng-deep .svg-inline--fa {
+  height: 16px !important;
+  color: white !important;
+  cursor: pointer;
+}
+
+a:hover {
+  color: $lion;
+}
