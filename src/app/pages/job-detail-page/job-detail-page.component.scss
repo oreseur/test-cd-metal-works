@@ -1,0 +1,33 @@
+.services-section {
+  //height: calc(100vh - 77px);
+
+  @media (min-width: 640px) {
+    width: 100vw;
+  }
+
+  @media (min-width: 768px) {
+    width: 90vw;
+  }
+
+  @media (min-width: 1024px) {
+    width: 80vw;
+  }
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  /* Center slide text vertically */
+  display: -webkit-box;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+img {
+  width: 100%;
+}

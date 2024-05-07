@@ -20,6 +20,7 @@ import {ServicesPageComponent} from "./pages/services-page/services-page.compone
 import {AboutPageComponent} from "./pages/about-page/about-page.component";
 import {ModalComponent} from "./components/modal/modal.component";
 import {DialogModule} from "primeng/dialog";
+import {JobDetailPageComponent} from "./pages/job-detail-page/job-detail-page.component";
 
 @NgModule({
   declarations: [
@@ -33,6 +34,7 @@ import {DialogModule} from "primeng/dialog";
     GalleryPageComponent,
     ServicesPageComponent,
     AboutPageComponent,
+    JobDetailPageComponent,
     ModalComponent
   ],
     imports: [
