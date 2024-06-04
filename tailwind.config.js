@@ -6,7 +6,11 @@ module.exports = {
   },
   darkMode: false, // or 'media' or 'class'
   theme: {
-    extend: {},
+    extend: {
+      fontFamily: {
+        'sans': ['Montserrat', 'ui-sans-serif', 'system-ui']
+      }
+    },
     colors: {
       'raisin-black': '#241E2Cff',
       'yinmn-blue': '#405174ff',

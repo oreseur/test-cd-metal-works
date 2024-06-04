@@ -1,11 +1,11 @@
 <meta name="description" title="Custom metal fabrication, welding, and millwright work | Services" content="CD Metal Works services such as custom metal fabrication, welding, and equipment setting/millwright work">
 
-<div class="h-100 pt-8">
-    <h2 class="w-full font-bold lg:text-4xl text-3xl lg:leading-10 leading-9 mb-12 lg:text-center text-neutral-900">
+<div class="h-100 py-8">
+    <h2 class="w-full font-bold lg:text-4xl text-3xl lg:leading-10 leading-9 px-2 md:px-0 mb-12 lg:text-center text-neutral-900">
         What kind of services do we offer?
     </h2>
 
-    <div class="grid grid-cols-2 mx-auto gap-4 services-section">
+    <div class="grid grid-cols-1 sm:grid-cols-2 px-2 md:px-0 mx-auto gap-4 services-section">
         <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showWeldingService()">
             <a>
                 <img class="rounded-t-lg" src="/assets/welding-2.jpg" alt="" />
@@ -80,7 +80,7 @@
     </div>
 </div>
 
-<app-modal #serviceModal title="Service">
+<app-modal #serviceModal title="Service" [width]="'90vw'">
     <div class="grid grid-cols-1">
         <img class="w-full" src="assets/welding-2.jpg">
         <div>

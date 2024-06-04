@@ -14,6 +14,10 @@ $space-cadet: #151F40ff;
   background-color: $yinmn-blue;
 }
 
+html body {
+  font-family: 'Montserrat', ui-sans-serif, system-ui;
+}
+
 img {
   object-fit: cover;
 

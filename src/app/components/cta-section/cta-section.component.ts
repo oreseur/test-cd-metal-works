@@ -22,7 +22,7 @@ export class CtaSectionComponent implements AfterViewInit {
       occupation: `4-year resident of Beverly Fairfax`
     },
     {
-      quote: `We have an overburdened infrastructure of roads, parking, and utilities. Local residents already suffer traffic gridlock and brownouts on a regular basis. Hackman’s current proposal for Television City would be the straw that breaks the camel’s back, and it would impact neighborhoods far beyond Beverly-Fairfax. Improving infrastructure must be integral to any future development plan.`,
+      quote: `Local residents already suffer traffic gridlock and brownouts on a regular basis. Hackman’s current proposal for Television City would be the straw that breaks the camel’s back, and it would impact neighborhoods far beyond Beverly-Fairfax. Improving infrastructure must be integral to any future development plan.`,
       name: `Michelle Menna`,
       occupation: `Broker Associate & Realtor, Keller Williams Realty`
     },

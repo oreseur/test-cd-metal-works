@@ -4,7 +4,7 @@ html,
 body {
   margin: 0;
   padding: 0;
-  font-family: 'Noto Sans', sans-serif;
+  font-family: 'Montserrat', sans-serif;
 }
 
 // ## Default
@@ -135,6 +135,8 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 }
 
 .services-section {
+  background-color: $yinmn-blue;
+
   @media (min-width: 640px) {
     width: 100vw;
   }
@@ -148,8 +150,6 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   }
 
   .services {
-    background-color: $yinmn-blue;
-
     .left-bar {
       border-left: 4px solid $lion;
     }
