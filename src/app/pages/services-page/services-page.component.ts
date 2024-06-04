@@ -7,9 +7,24 @@ import {ModalComponent} from "../../components/modal/modal.component";
   styleUrls: ['./services-page.component.scss']
 })
 export class ServicesPageComponent {
-  @ViewChild('serviceModal') serviceModal: ModalComponent;
+  @ViewChild('customFabricationModal') customFabricationModal: ModalComponent;
+  @ViewChild('structuralSteelModal') structuralSteelModal: ModalComponent;
+  @ViewChild('pipingModal') pipingModal: ModalComponent;
+  @ViewChild('plasmaModal') plasmaModal: ModalComponent;
 
-  showWeldingService() {
-    this.serviceModal.show()
+  showCustomFabService() {
+    this.customFabricationModal.show()
+  }
+
+  showStructuralService() {
+    this.structuralSteelModal.show()
+  }
+
+  showPipingService() {
+    this.pipingModal.show()
+  }
+
+  showPlasmaService() {
+    this.plasmaModal.show()
   }
 }
