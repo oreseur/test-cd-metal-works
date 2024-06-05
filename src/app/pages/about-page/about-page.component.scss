@@ -12,9 +12,12 @@
   @media (min-width: 1024px) {
     width: 80vw;
   }
+}
 
-  .headshot {
+.headshot {
+  img {
     height: 325px !important;
     width: 325px !important;
+    object-fit: cover;
   }
 }
