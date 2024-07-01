@@ -4,7 +4,7 @@
 <div class="services-section mx-auto">
     <div
             id="carouselExampleCaptions"
-            class="relative"
+            class="relative carousel-wrapper"
             data-twe-carousel-init
             data-twe-ride="carousel">
         <!--Carousel indicators-->
@@ -40,18 +40,14 @@
         </div>
 
         <!--Carousel items-->
-        <div
-                class="relative w-full overflow-hidden after:clear-both after:block after:content-['']">
+        <div class="relative carousel-main overflow-hidden after:clear-both after:block after:content-['']">
             <!--First item-->
             <div
-                    class="relative float-left -mr-[100%] w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                    class="relative float-left -mr-[100%] w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none carousel-slide"
                     data-twe-carousel-active
                     data-twe-carousel-item
-                    style="backface-visibility: hidden">
-                <img
-                        src="assets/barstow-bitcoin-pics/Barstow1.jpeg"
-                        class="block w-full"
-                        alt="..." />
+                    style="backface-visibility: hidden; background-size: cover; background-position: center"
+                    [ngStyle]="{ 'background-image': 'url(' + imageOne + ')'}">
                 <div
                         class="absolute inset-x-[15%] bottom-5 hidden py-5 text-center text-white md:block">
                     <h5 class="text-xl">First slide label</h5>
@@ -62,13 +58,10 @@
             </div>
             <!--Second item-->
             <div
-                    class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                    class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none carousel-slide"
                     data-twe-carousel-item
-                    style="backface-visibility: hidden">
-                <img
-                        src="assets/barstow-bitcoin-pics/Barstow2.jpeg"
-                        class="block w-full"
-                        alt="..." />
+                    style="backface-visibility: hidden; background-size: cover; background-position: center"
+                    [ngStyle]="{ 'background-image': 'url(' + imageTwo + ')'}">
                 <div
                         class="absolute inset-x-[15%] bottom-5 hidden py-5 text-center text-white md:block">
                     <h5 class="text-xl">Second slide label</h5>
@@ -77,15 +70,12 @@
                     </p>
                 </div>
             </div>
-            <!--Third item-->
+            Third item
             <div
-                    class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                    class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none carousel-slide"
                     data-twe-carousel-item
-                    style="backface-visibility: hidden">
-                <img
-                        src="assets/barstow-bitcoin-pics/Barstow3.jpeg"
-                        class="block w-full"
-                        alt="..." />
+                    style="backface-visibility: hidden; background-size: cover; background-position: center"
+                    [ngStyle]="{ 'background-image': 'url(' + imageThree + ')'}">
                 <div
                         class="absolute inset-x-[15%] bottom-5 hidden py-5 text-center text-white md:block">
                     <h5 class="text-xl">Third slide label</h5>
@@ -95,13 +85,10 @@
                 </div>
             </div>
             <div
-                    class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none"
+                    class="relative float-left -mr-[100%] hidden w-full transition-transform duration-[600ms] ease-in-out motion-reduce:transition-none carousel-slide"
                     data-twe-carousel-item
-                    style="backface-visibility: hidden">
-                <img
-                        src="assets/barstow-bitcoin-pics/Barstow4.jpeg"
-                        class="block w-full"
-                        alt="..." />
+                    style="backface-visibility: hidden; background-size: cover; background-position: center"
+                    [ngStyle]="{ 'background-image': 'url(' + imageFour + ')'}">
                 <div
                         class="absolute inset-x-[15%] bottom-5 hidden py-5 text-center text-white md:block">
                     <h5 class="text-xl">Third slide label</h5>

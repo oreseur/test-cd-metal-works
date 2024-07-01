@@ -1,32 +1,19 @@
 .services-section {
   //height: calc(100vh - 77px);
 
-  @media (min-width: 640px) {
-    width: 100vw;
-  }
+  width: 86.45vh;
+  height: 65vh;
 
   @media (min-width: 768px) {
-    width: 90vw;
+    width: 99.75vh;
+    height: 75vh;
   }
 
   @media (min-width: 1024px) {
-    width: 80vw;
+    width: 106.6vh;
+    height: 85vh;
   }
 }
-
-//.swiper-slide {
-//  text-align: center;
-//  font-size: 18px;
-//  /* Center slide text vertically */
-//  display: -webkit-box;
-//  -webkit-box-pack: center;
-//  -ms-flex-pack: center;
-//  -webkit-justify-content: center;
-//  justify-content: center;
-//  -webkit-box-align: center;
-//  -webkit-align-items: center;
-//  align-items: center;
-//}
 
 /* CSS Code */
 .swiper-wrapper {
@@ -42,5 +29,20 @@
 }
 
 img {
+  width: 100%;
+}
+
+.carousel-wrapper {
+  height: 100%;
+  width: 100%;
+}
+
+.carousel-main {
+  height: 100%;
+  width: 100%;
+}
+
+.carousel-slide {
+  height: 100%;
   width: 100%;
 }
