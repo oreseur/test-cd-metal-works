@@ -6,7 +6,7 @@
     </h2>
 
     <div class="grid grid-cols-1 sm:grid-cols-2 px-2 md:px-0 mx-auto gap-4 services-section">
-        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showCustomFabService()">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showCustomFabService($event)">
             <a>
                 <img class="rounded-t-lg w-100 image-service" src="/assets/services-pics/custom-fab-1.jpeg" alt="" />
             </a>
@@ -18,9 +18,9 @@
             </div>
         </div>
         
-        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showStructuralService()">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showStructuralService($event)">
             <a>
-                <img class="rounded-t-lg w-100 image-service" src="/assets/services-pics/structural-1.jpg" alt="" />
+                <img class="rounded-t-lg w-100 image-service" src="/assets/services-pics/structural-steel-1.jpg" alt="" />
             </a>
             <div class="p-5">
                 <a href="#">
@@ -30,7 +30,7 @@
             </div>
         </div>
         
-        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showPipingService()">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showPipingService($event)">
             <a>
                 <img class="rounded-t-lg w-100 image-service" src="/assets/services-pics/piping-1.jpg" alt="" />
             </a>
@@ -42,7 +42,7 @@
             </div>
         </div>
         
-        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto">
+        <div class="bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700 mx-auto" (click)="showPlasmaService($event)">
             <a>
                 <img class="rounded-t-lg w-100 image-service" src="/assets/services-pics/plasma-table-1.jpeg" alt="" />
             </a>
@@ -91,7 +91,7 @@
 
 <app-modal #structuralSteelModal title="Service" [width]="'90vw'" [height]="'90vh'">
     <div class="grid grid-cols-1">
-        <img class="w-full modal-image" src="assets/services-pics/structural-1.jpg">
+        <img class="w-full modal-image" src="assets/services-pics/structural-steel-1.jpg">
         <div>
             Our structural steel services provide robust, high-quality solutions for your construction and engineering needs. Utilizing state-of-the-art machinery and skilled craftsmanship, we create durable, tailor-made steel structures that meet precise specifications and ensure superior performance. Our expert team focuses on the implementation of building projects, ensuring that every steel component is installed with precision and reliability. Whether you need custom steel beams, columns, or intricate architectural elements, our structural steel services are designed to enhance your projects with reliable and bespoke solutions, delivering outstanding results every time.
         </div>

@@ -1,4 +1,4 @@
-import { Component, Input, NgZone, TemplateRef } from '@angular/core';
+import { Component, Input, NgZone, ElementRef } from '@angular/core';
 import to from 'await-to-js';
 
 @Component({
@@ -18,11 +18,22 @@ export class ModalComponent {
   _show = false;
 
 
-  constructor(private zone: NgZone) {}
+  constructor(private zone: NgZone,
+              private elementRef: ElementRef) {}
 
   show(): void {
     this.zone.run((): void => {
       this._show = true;
     });
+  }
+
+  close(): void {
+    this.zone.run((): void => {
+      this._show = false;
+    });
+  }
+
+  contains(target: HTMLElement): boolean {
+    return this.elementRef.nativeElement.contains(target);
   }
 }
