@@ -132,6 +132,12 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   .top-left-image {
     max-width: 100%;
   }
+
+  ::ng-deep .svg-inline--fa {
+    height: 16px !important;
+    color: black !important;
+    cursor: pointer;
+  }
 }
 
 .services-section {
