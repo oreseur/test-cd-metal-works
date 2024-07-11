@@ -13,6 +13,25 @@
   }
 }
 
+.icon-background {
+  background-image: url("/assets/horizontal-logo.png");
+}
+
+.icon {
+  @media (max-width: 640px) {
+    width: 2.5rem;
+    .icon-background {
+      background-image: url("/assets/main-logo.png");
+    }
+  }
+}
+
+@media (max-width: 640px) {
+  .header-item {
+    font-size: smaller;
+  }
+}
+
 .sticky-header.sticky {
   box-shadow: 0 2px 4px rgba(0,0,0,0.1); // Same shadow here
 }

@@ -30,7 +30,7 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   }
 
   @media (min-width: 1024px) {
-    height: calc(80vh - 154px);
+    height: calc(87vh - 154px);
   }
 
   img {
@@ -96,7 +96,18 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 }
 
 .professionals-section {
-  background-color: white;
+  @media (max-width: 640px) {
+    .professionals-content {
+      padding: .5rem;
+    }
+    .professionals-header {
+      font-size: x-large;
+    }
+
+    .professionals-paragraph {
+      font-size: small;
+    }
+  }
 
   @media (min-width: 640px) {
     width: 100vw;
@@ -141,8 +152,6 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 }
 
 .services-section {
-  background-color: $yinmn-blue;
-
   @media (min-width: 640px) {
     width: 100vw;
   }
@@ -156,6 +165,8 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   }
 
   .services {
+    background-color: $yinmn-blue;
+
     .left-bar {
       border-left: 4px solid $lion;
     }
@@ -163,7 +174,12 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
 }
 
 .quote-section {
-  background-color: white;
+
+  @media (max-width: 640px) {
+    .quote-padding {
+      padding: .5rem;
+    }
+  }
 
   @media (min-width: 640px) {
     width: 100vw;

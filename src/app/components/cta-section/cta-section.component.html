@@ -1,5 +1,5 @@
 <div class="hero">
-    <img src="/assets/welding-1.jpg" alt="guy welding">
+    <img src="/assets/hero.jpeg" alt="guy welding">
 
     <div class="hero__cnt">
         <p style="font-size: 1rem">Fabrication done right</p>
@@ -7,26 +7,26 @@
     </div>
 </div>
 
-<div class="grid grid-cols-1 lg:grid-cols-2 mx-auto px-2 py-6 lg:p-6 professionals-section">
+<div class="grid grid-cols-1 lg:grid-cols-2 mx-auto py-6 professionals-section">
 
     <!-- Left Column for Images -->
     <div class="w-full py-2 md:p-0">
         <!-- Add your images here -->
-        <img src="/assets/combined-welding.png" alt="Description" class="top-left-image h-full wider">
+        <img src="/assets/home-page-1.jpg" alt="Description" class="top-left-image h-full wider">
     </div>
 
     <!-- Right Column for Content -->
-    <div class="w-full md:pl-10">
+    <div class="w-full md:pl-10 professionals-content">
         <!-- Heading and Subheading -->
         <div class="bg-gray-100 px-4 left-bar">
             <div class="text-xs uppercase tracking-wide top-header-text">The best professional welders and fabricators in the treasure valley</div>
-            <h1 class="text-3xl font-bold mt-2">
+            <h1 class="text-3xl font-bold mt-2 professionals-header">
                 Residential & Commercial Boise Welding and Fabrication
             </h1>
         </div>
 
         <!-- Text Block -->
-        <p class="text-black mb-6 pt-2">
+        <p class="text-black mb-6 pt-2 professionals-paragraph">
             We understand the importance of precision and quality in every project we undertake. You don't become a leader in metal fabrication by cutting corners, which is why we ensure each project meets the highest standards. Our cutting services cater to industries requiring custom metal parts and components, guaranteeing top-notch results every time.<br><br>
 
             In the realm of process piping and structural steel solutions, we recognize the critical role of quality, strength, and performance at a competitive price. Precision and reliability are our top priorities. Utilizing state-of-the-art machinery and skilled craftsmanship, we create custom piping systems designed to meet precise specifications and ensure optimal performance. Similarly, our structural steel services are tailored to meet the specific needs of construction projects, offering robust solutions for custom steel beams, columns, and architectural elements. Our commitment to excellence makes us a preferred choice for complex piping networks and specialized fittings.<br><br>
@@ -91,16 +91,12 @@
     </div>
     <div class="w-full">
         <!-- Add your images here -->
-        <img src="/assets/bitcoin-fans-home-page.jpg" alt="Description" class="top-left-image h-full">
+        <img src="/assets/home-page-2.jpg" alt="Description" class="top-left-image h-full">
     </div>
 </div>
 
-<div class="grid grid-cols-1 lg:grid-cols-2 mx-auto quote-section py-6 px-2 lg:p-6 gap-4">
-    <div class="w-full">
-        <!-- Add your images here -->
-        <img src="/assets/truck-forklift-combined.jpeg" alt="Description" class="top-left-image h-full wider">
-    </div>
-    <div>
+<div class="grid grid-cols-1 mx-auto quote-section py-6">
+    <div class="quote-padding">
         <swiper-container #swiperContainer init="false">
             <swiper-slide *ngFor="let feedback of neighborsFeedback">
                 <div class="flex jusitfy-center items-center flex-col">
