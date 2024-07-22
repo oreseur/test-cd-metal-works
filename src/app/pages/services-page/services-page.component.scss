@@ -15,7 +15,13 @@
 }
 
 .modal-image {
-  height: 60vh;
+  height: 25vh;
+}
+
+@media (min-width: 640px) {
+  .modal-image {
+    height: 60vh;
+  }
 }
 
 .image-service {

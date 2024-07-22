@@ -14,6 +14,12 @@
   }
 }
 
+@media (max-width: 640px) {
+  .hero-image {
+    height: 25vh;
+  }
+}
+
 .headshot {
   img {
     height: 325px !important;

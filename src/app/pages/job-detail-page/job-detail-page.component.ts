@@ -46,6 +46,11 @@ export class JobDetailPageComponent implements OnInit, AfterViewInit {
       this.imageTwo = 'assets/fresca-corn-pics/piping-2.jpeg';
       this.imageThree = 'assets/fresca-corn-pics/piping-3.jpeg';
       this.imageFour = 'assets/fresca-corn-pics/piping-4.jpeg';
+    } else if (name === 'findlay') {
+      this.imageOne = 'assets/findlay-pics/findlay-1.jpeg';
+      this.imageTwo = 'assets/findlay-pics/findlay-2.jpeg';
+      this.imageThree = 'assets/findlay-pics/findlay-3.jpeg';
+      this.imageFour = 'assets/findlay-pics/findlay-4.jpeg';
     } else if (name === 'tv-farms') {
       this.imageOne = 'assets/tv-farms-pics/tv-1.jpg';
       this.imageTwo = 'assets/tv-farms-pics/tv-2.jpg';
