@@ -18,6 +18,10 @@
   .hero-image {
     height: 25vh;
   }
+
+  .headshot-container {
+    @apply pt-6;
+  }
 }
 
 .headshot {
