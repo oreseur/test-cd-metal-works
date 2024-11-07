@@ -141,7 +141,11 @@ $hero-bg-mix: rgba(#29042f, 0.4); // hide with false
   }
 
   .top-left-image {
-    max-width: 100%;
+    width: 100%;
+    height: auto; /* Allows image height to scale with width */
+    max-width: 100%; /* Prevents overflow */
+    object-fit: cover; /* Ensures the image covers the container without distortion */
+    aspect-ratio: 4 / 5; /* Enforces the aspect ratio for consistent scaling */
   }
 
   ::ng-deep .svg-inline--fa {
