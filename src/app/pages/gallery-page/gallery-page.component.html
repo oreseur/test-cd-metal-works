@@ -1,30 +1,46 @@
-<meta name="description" title="Gallery | Jobs finished by CD Metal Works" content="CD Metal Works gallery displaying jobs involving welding and custom fabrication">
+<div class="gallery-container grid grid-cols-1 lg:grid-cols-2 relative"
+     (mouseleave)="clearHero()">
 
-<div class="grid grid-cols-1 lg:grid-cols-2 gallery-container" [style.background-image]="backgroundImageUrl">
-    <div>
+    <!-- Full-bleed overlay container (z:2) -->
+    <div class="hero-bleed pointer-events-none" aria-hidden="true">
+        <!-- two stacked layers for crossfade -->
+        <div class="hero-layer" [class.show]="showA" [style.background-image]="heroAUrl"></div>
+        <div class="hero-layer" [class.show]="!showA" [style.background-image]="heroBUrl"></div>
+        <!-- dark overlay above image, below labels -->
+        <div class="hero-scrim"></div>
+    </div>
+
+    <!-- TILE 1 -->
+    <div (mouseenter)="setHero('/assets/combined-images-for-gallery/barstow-combined.jpg')">
         <a href="/gallery/job/bitcoin">
-            <div class="h-full max-w-full wider image-effect image-1">
+            <div class="h-full max-w-full image-effect image-1">
                 <div class="overlay-text">Barstow Bitcoin Frames</div>
             </div>
         </a>
     </div>
-    <div>
+
+    <!-- TILE 2 -->
+    <div (mouseenter)="setHero('/assets/combined-images-for-gallery/findlay-combined.jpeg')">
         <a href="/gallery/job/findlay">
-            <div class="h-full max-w-full wider image-effect image-2">
+            <div class="h-full max-w-full image-effect image-2">
                 <div class="overlay-text">Findlay Food Coatings</div>
             </div>
         </a>
     </div>
-    <div>
+
+    <!-- TILE 3 -->
+    <div (mouseenter)="setHero('/assets/combined-images-for-gallery/tv-farms-combined.jpg')">
         <a href="/gallery/job/tv-farms">
-            <div class="h-full max-w-full wider image-effect image-3">
+            <div class="h-full max-w-full image-effect image-3">
                 <div class="overlay-text">Treasure Valley Farms</div>
             </div>
         </a>
     </div>
-    <div>
+
+    <!-- TILE 4 -->
+    <div (mouseenter)="setHero('/assets/combined-images-for-gallery/fresca-combined.jpeg')">
         <a href="/gallery/job/fresca">
-            <div class="h-full max-w-full wider image-effect image-4">
+            <div class="h-full max-w-full image-effect image-4">
                 <div class="overlay-text">Fresca Cornroom</div>
             </div>
         </a>

@@ -2,80 +2,109 @@
 
 .gallery-container {
   height: calc(100vh - 74px);
+  position: relative;
+  overflow: hidden;
 }
 
+/* Container for the two crossfading layers */
+.hero-bleed {
+  position: absolute;
+  inset: 0;
+  z-index: 2;   /* below labels, above tile backgrounds */
+  pointer-events: none;
+}
+
+.hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 0; /* stays below .overlay-text because .overlay-text has z-index: 3 */
+  /* A simple dark layer; adjust the alpha to taste */
+  background: rgba(0, 0, 0, 0.42);
+  opacity: 0;
+  transition: opacity 220ms ease;
+  pointer-events: none;
+}
+
+.gallery-container:hover .hero-scrim {
+  opacity: 1;
+}
+
+/* Each layer covers the container */
+.hero-layer {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  opacity: 0;
+  transform: scale(1.02); /* gentle parallax-style settle */
+  transition:
+          opacity 600ms ease,
+          transform 700ms cubic-bezier(.2,.6,.2,1);
+  will-change: opacity, transform;
+}
+
+/* Visible layer */
+.hero-layer.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Tiles (no z-index so they don't trap labels) */
 .image-effect {
   position: relative;
   cursor: pointer;
   background-size: cover;
   background-position: center;
   overflow: hidden;
+  min-height: 40vh;
 }
 
+/* Optional per-tile dimmer */
 .image-effect::after {
-  content: ''; /* This is necessary for a pseudo-element */
+  content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(0, 0, 0, 0.6); /* Semi-transparent black overlay */
-  opacity: 0; /* Start fully transparent */
-  transition: opacity 0.3s ease; /* Smooth transition for the hover effect */
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  opacity: 0;
+  transition: opacity 0.25s ease;
 }
 
+/* Labels above hero (z:3) */
 .overlay-text {
-  color: white; /* Text color */
-  background: rgba(0, 0, 0, 0); /* Semi-transparent black background */
-  padding: 5px 10px; /* Padding around the text */
+  color: #fff;
+  padding: 5px 10px;
   position: absolute;
-  top: 50%; /* Center vertically */
-  left: 50%; /* Center horizontally */
-  transform: translate(-50%, -50%); /* Offset the position by half the element's width and height */
-  font-size: 28px; /* Adjust font size as needed */
-  font-weight: bold; /* Make text bold */
-  z-index: 2; /* Ensure the text is above the pseudo-element overlay */
-  transition: opacity 0.3s ease; /* Smooth transition for the hover effect */
-  opacity: 0; /* Start fully transparent */
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 28px;
+  font-weight: bold;
+  z-index: 3;
+  transition: opacity 200ms ease, transform 400ms cubic-bezier(.2,.6,.2,1);
+  opacity: 0;
   border-bottom: 2px solid $lion;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+  text-shadow: 0 2px 8px rgba(0,0,0,.6);
 }
 
-.image-effect:hover::after,
-.image-effect:hover .overlay-text {
-  opacity: 1; /* Fully visible when hovered */
+/* Show all labels when pointer is inside container */
+.gallery-container:hover .overlay-text { opacity: .85; }
+.image-effect:hover .overlay-text { opacity: 1; transform: translate(-50%, -50%) scale(1.03); }
+.image-effect:hover::after { opacity: 1; }
+
+/* Thumbnails */
+.image-1 { background-image: url("/assets/forklift.jpg"); }
+.image-2 { background-image: url("/assets/findlay.jpeg"); }
+.image-3 { background-image: url("/assets/structural-1.jpg"); }
+.image-4 { background-image: url("/assets/welding-2.jpg"); }
+
+/* Respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero-layer { transition: opacity 150ms linear; transform: none; }
+  .hero-layer.show { transform: none; }
 }
 
-.image-1 {
-  background-image: url("/assets/forklift.jpg");
-}
-
-.image-1:hover {
-  background-image: url("/assets/combined-images-for-gallery/barstow-combined.jpg");
-}
-
-.image-2 {
-  background-image: url("/assets/findlay.jpeg");
-}
-
-.image-2:hover {
-  background-image: url("/assets/combined-images-for-gallery/findlay-combined.jpeg");
-}
-
-.image-3 {
-  background-image: url("/assets/structural-1.jpg");
-}
-
-.image-3:hover {
-  background-image: url("/assets/combined-images-for-gallery/tv-farms-combined.jpg");
-}
-
-.image-4 {
-  background-image: url(/assets/welding-2.jpg);
-}
-
-.image-4:hover {
-  background-image: url("/assets/combined-images-for-gallery/fresca-combined.jpeg");
+@media (min-width: 1024px) {
+  .image-effect { min-height: calc((100vh - 74px) / 2); }
 }
