@@ -22,7 +22,7 @@ import {ModalComponent} from "./components/modal/modal.component";
 import {DialogModule} from "primeng/dialog";
 import {JobDetailPageComponent} from "./pages/job-detail-page/job-detail-page.component";
 import {EditorComponent} from "@tinymce/tinymce-angular";
-import { TinymceComponent } from './components/tinymce/tinymce.component';
+import { TinymceModule } from './components/tinymce/tinymce.module';
 
 @NgModule({
     declarations: [
@@ -37,8 +37,7 @@ import { TinymceComponent } from './components/tinymce/tinymce.component';
         ServicesPageComponent,
         AboutPageComponent,
         JobDetailPageComponent,
-        ModalComponent,
-        TinymceComponent
+        ModalComponent
     ],
     imports: [
         BrowserModule,
@@ -56,7 +55,8 @@ import { TinymceComponent } from './components/tinymce/tinymce.component';
         }),
         BrowserAnimationsModule,
         DialogModule,
-        EditorComponent
+        EditorComponent,
+        TinymceModule
     ],
   providers: [],
   bootstrap: [AppComponent],

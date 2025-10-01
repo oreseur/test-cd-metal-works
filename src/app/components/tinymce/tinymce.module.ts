@@ -10,6 +10,8 @@ import { ModalModule } from '../modal/modal.module';
   imports: [EditorModule, FormsModule, ModalModule],
   declarations: [TinymceComponent],
   exports: [TinymceComponent],
-  providers: [{ provide: '', useValue: '/tinymce/tinymce.min.js' }]
+  providers: [
+    { provide: 'TINYMCE_BASE_URL', useValue: '/tinymce/tinymce.min.js' }
+  ]
 })
 export class TinymceModule {}

@@ -1,4 +1,4 @@
-import {Component, EventEmitter, Input, Output} from '@angular/core';
+import {Component, EventEmitter, Input, Output, Inject} from '@angular/core';
 import { EventObj } from '@tinymce/tinymce-angular/editor/Events';
 import tinymce, { RawEditorOptions, Editor } from 'tinymce';
 
@@ -14,7 +14,7 @@ export class TinymceComponent {
   @Input() content: string;
   @Output() contentChange: EventEmitter<string> = new EventEmitter<string>();
 
-  constructor() { }
+  constructor(@Inject('TINYMCE_BASE_URL') private tinymceBaseUrl: string) { }
 
   config: RawEditorOptions = {
     id: 'tinymce-editor-' + Math.floor(Math.random() * 1000000),
@@ -93,7 +93,7 @@ export class TinymceComponent {
     skin: 'oxide', // window.matchMedia('(prefers-color-scheme: dark)').matches ? 'oxide-dark' : 'oxide',
     content_css: 'default', // window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default',
     content_style: 'body { font-family:Helvetica,Arial,sans-serif; font-size:16px }',
-    base_url: '/tinymce', // Root for resources
+    base_url: this.tinymceBaseUrl, // Root for resources
     suffix: '.min', // Suffix to use when loading resources
     branding: false,
     resize: true,
