@@ -21,7 +21,6 @@ import {AboutPageComponent} from "./pages/about-page/about-page.component";
 import {ModalComponent} from "./components/modal/modal.component";
 import {DialogModule} from "primeng/dialog";
 import {JobDetailPageComponent} from "./pages/job-detail-page/job-detail-page.component";
-import {EditorComponent} from "@tinymce/tinymce-angular";
 import { TinymceModule } from './components/tinymce/tinymce.module';
 
 @NgModule({
@@ -55,10 +54,18 @@ import { TinymceModule } from './components/tinymce/tinymce.module';
         }),
         BrowserAnimationsModule,
         DialogModule,
-        EditorComponent,
         TinymceModule
     ],
-  providers: [],
+  providers: [
+    {
+      provide: 'TINYMCE_BASE_URL',
+      useValue: '/tinymce/'
+    },
+    {
+      provide: 'TINYMCE_SUFFIX', 
+      useValue: '.min'
+    }
+  ],
   bootstrap: [AppComponent],
   schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })

@@ -3,6 +3,11 @@ import { EventObj } from '@tinymce/tinymce-angular/editor/Events';
 import tinymce, { RawEditorOptions, Editor } from 'tinymce';
 
 declare var $: any;
+declare global {
+  interface Window {
+    tinymce: any;
+  }
+}
 
 @Component({
   selector: 'tinymce',
@@ -14,11 +19,23 @@ export class TinymceComponent {
   @Input() content: string;
   @Output() contentChange: EventEmitter<string> = new EventEmitter<string>();
 
-  constructor(@Inject('TINYMCE_BASE_URL') private tinymceBaseUrl: string) { }
+  constructor(
+    @Inject('TINYMCE_BASE_URL') private tinymceBaseUrl: string,
+    @Inject('TINYMCE_SUFFIX') private tinymceSuffix: string
+  ) {
+    // Ensure TinyMCE is available
+    if (typeof window !== 'undefined' && !window.tinymce) {
+      console.warn('TinyMCE is not loaded. Make sure the script is included in index.html');
+    }
+  }
 
   config: RawEditorOptions = {
     id: 'tinymce-editor-' + Math.floor(Math.random() * 1000000),
     height: 'auto',
+    // Explicitly disable cloud features and API key
+    apiKey: null,
+    // Disable API key validation
+    license_key: '',
     menubar: 'file edit view insert format tools table help',
     menu: {
       file: { title: 'File', items: 'fullscreen preview | export print | deleteallconversations' },
@@ -74,7 +91,6 @@ export class TinymceComponent {
       'emoticons',
       'accordion'
     ],
-    promotion: false,
     toolbar:
         'undo redo blocks blockquote | bold italic underline strikethrough removeformat | numlist bullist table | outdent indent | link appbloksUploadButton appbloksGalleryButton media | align charmap emoticons code fullscreen',
     // ' accordion accordionremove | ltr rtl'
@@ -94,8 +110,13 @@ export class TinymceComponent {
     content_css: 'default', // window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default',
     content_style: 'body { font-family:Helvetica,Arial,sans-serif; font-size:16px }',
     base_url: this.tinymceBaseUrl, // Root for resources
-    suffix: '.min', // Suffix to use when loading resources
+    suffix: this.tinymceSuffix, // Suffix to use when loading resources
+    // Explicitly disable cloud features
+    promotion: false,
     branding: false,
+    // Disable cloud services
+    cloud_channel: '',
+    cloud_token: '',
     resize: true,
     max_height: 600,
     autoresize_bottom_margin: 15
