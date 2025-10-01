@@ -48,3 +48,4 @@ venv/
 # npm
 .npm
 .netlify
+node_modules
