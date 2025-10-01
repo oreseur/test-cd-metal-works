@@ -21,22 +21,25 @@ import {AboutPageComponent} from "./pages/about-page/about-page.component";
 import {ModalComponent} from "./components/modal/modal.component";
 import {DialogModule} from "primeng/dialog";
 import {JobDetailPageComponent} from "./pages/job-detail-page/job-detail-page.component";
+import {EditorComponent} from "@tinymce/tinymce-angular";
+import { TinymceComponent } from './components/tinymce/tinymce.component';
 
 @NgModule({
-  declarations: [
-    AppComponent,
-    HomePageComponent,
-    HeaderComponent,
-    CtaSectionComponent,
-    FooterComponent,
-    ContactPageComponent,
-    BannerComponent,
-    GalleryPageComponent,
-    ServicesPageComponent,
-    AboutPageComponent,
-    JobDetailPageComponent,
-    ModalComponent
-  ],
+    declarations: [
+        AppComponent,
+        HomePageComponent,
+        HeaderComponent,
+        CtaSectionComponent,
+        FooterComponent,
+        ContactPageComponent,
+        BannerComponent,
+        GalleryPageComponent,
+        ServicesPageComponent,
+        AboutPageComponent,
+        JobDetailPageComponent,
+        ModalComponent,
+        TinymceComponent
+    ],
     imports: [
         BrowserModule,
         AppRoutingModule,
@@ -52,7 +55,8 @@ import {JobDetailPageComponent} from "./pages/job-detail-page/job-detail-page.co
             // toastClass: "toastrStyling"
         }),
         BrowserAnimationsModule,
-        DialogModule
+        DialogModule,
+        EditorComponent
     ],
   providers: [],
   bootstrap: [AppComponent],

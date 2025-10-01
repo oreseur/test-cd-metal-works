@@ -1,3 +1,5 @@
+<script src="tinymce/tinymce.min.js" referrerpolicy="origin" crossorigin="anonymous"></script>
+
 <section class="bg-white py-5">
     <div class="px-4 mx-auto max-w-screen-md">
         <h2 class="mb-4 text-4xl tracking-tight font-extrabold text-center text-black">Contact Us</h2>
@@ -39,15 +41,9 @@
                         required>
             </div>
             <div class="sm:col-span-2">
-                <label for="message" class="block mb-2 text-sm font-medium text-black">Your message</label>
-                <textarea
-                        id="message"
-                        name="message"
-                        [(ngModel)]="contactFormData.message"
-                        rows="6"
-                        #message="ngModel"
-                        class="bg-white block p-2.5 w-full text-sm text-gray-900 rounded-lg shadow-sm border border-gray-300 focus:ring-primary-500 focus:border-primary-500"
-                        placeholder="Leave a comment..."></textarea>
+<!--                <label for="message" class="block mb-2 text-sm font-medium text-black">Your message</label>-->
+                <tinymce #TinymceEditorComponent [(content)]="message"></tinymce>
+                {{message}}
             </div>
             <button form="contact"
                     type="submit"

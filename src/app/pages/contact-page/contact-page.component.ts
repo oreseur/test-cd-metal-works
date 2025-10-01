@@ -1,6 +1,7 @@
-import { Component } from '@angular/core';
+import {Component, EventEmitter, Input, Output, ViewChild} from '@angular/core';
 import {HttpClient, HttpParams} from "@angular/common/http";
 import {ToastrService} from "ngx-toastr";
+import { TinymceComponent } from '../../components/tinymce/tinymce.component';
 
 declare var $: any;
 
@@ -10,14 +11,18 @@ declare var $: any;
   styleUrls: ['./contact-page.component.scss']
 })
 export class ContactPageComponent {
+  @ViewChild(TinymceComponent) tinymceEditorComponent: TinymceComponent;
 
   constructor(
       private httpClient: HttpClient,
       private toastr: ToastrService
   ) { }
 
+  message: string = '';
+
   contactFormData: any = {
-    name: null
+    name: null,
+    message: null
   };
 
   async onSubmit(event: any) {
@@ -28,7 +33,7 @@ export class ContactPageComponent {
         .append('name', $form.find('input[name="name"]').val())
         .append('email', $form.find('input[name="email"]').val())
         .append('subject', $form.find('input[name="subject"]').val())
-        .append('message', $form.find('textarea[name="message"]').val());
+        .append('message', this.message);
 
     console.log('form submitting', data);
 
